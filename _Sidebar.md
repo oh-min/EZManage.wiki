@@ -4,6 +4,7 @@
 
 
 ## ⚙️ 아키텍처 구조
+- [ERD](https://github.com/oh-min/EZManage/wiki/🧾-ERD)
 
 ## 📚 TIL
 
