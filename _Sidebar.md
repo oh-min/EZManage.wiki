@@ -5,6 +5,7 @@
 
 ## ⚙️ 아키텍처 구조
 - [ERD](https://github.com/oh-min/EZManage/wiki/🧾-ERD)
+- [도메인 다이어그램](https://github.com/oh-min/EZManage/wiki/📊-도메인-다이어그램)
 
 ## 📚 TIL
 
